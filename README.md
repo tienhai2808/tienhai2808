@@ -31,7 +31,7 @@ $ projects --top10
   instay-ai            4 commits    █████░░░░░░░░░░░░░░░░░░░░ 21.05 %
   instay-be            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
   instay-fe            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
-  instay-infra         1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
   tienhai2808          1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
+  instay-infra         1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
 ```
 <!--END_SECTION:dashboard-->
