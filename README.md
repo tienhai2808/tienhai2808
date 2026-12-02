@@ -19,19 +19,19 @@ $ tools --list
 > RabbitMQ, Kafka, Docker, Jupyter Notebook, Ubuntu, AWS, Google Cloud
 
 $ languages --top5
-> C#                   10.9 MB      ██████████████░░░░░░░░░░░ 58.85 %
-  TypeScript           3.0 MB       ████░░░░░░░░░░░░░░░░░░░░░ 16.27 %
-  Go                   2.8 MB       ███░░░░░░░░░░░░░░░░░░░░░░ 14.94 %
-  JavaScript           593.9 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 3.12 %
-  Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 2.14 %
+> C#                   11.0 MB      ██████████████░░░░░░░░░░░ 58.93 %
+  TypeScript           3.1 MB       ████░░░░░░░░░░░░░░░░░░░░░ 16.35 %
+  Go                   2.8 MB       ███░░░░░░░░░░░░░░░░░░░░░░ 14.83 %
+  JavaScript           593.9 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 3.10 %
+  Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 2.12 %
 
 $ projects --top10
-> reality_loop-be      5 commits    ██████░░░░░░░░░░░░░░░░░░░ 26.32 %
-  reality_loop-fe      4 commits    █████░░░░░░░░░░░░░░░░░░░░ 21.05 %
-  instay-ai            4 commits    █████░░░░░░░░░░░░░░░░░░░░ 21.05 %
-  instay-fe            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
-  instay-be            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
-  instay-infra         1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
-  tienhai2808          1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
+> reality_loop-be      6 commits    ███████░░░░░░░░░░░░░░░░░░ 28.57 %
+  reality_loop-fe      5 commits    █████░░░░░░░░░░░░░░░░░░░░ 23.81 %
+  instay-ai            4 commits    ████░░░░░░░░░░░░░░░░░░░░░ 19.05 %
+  instay-be            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 9.52 %
+  instay-fe            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 9.52 %
+  instay-infra         1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 4.76 %
+  tienhai2808          1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 4.76 %
 ```
 <!--END_SECTION:dashboard-->
