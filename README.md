@@ -26,12 +26,12 @@ $ languages --top5
   Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 2.12 %
 
 $ projects --top10
-> reality_loop-be      6 commits    ███████░░░░░░░░░░░░░░░░░░ 28.57 %
-  reality_loop-fe      5 commits    █████░░░░░░░░░░░░░░░░░░░░ 23.81 %
-  instay-ai            4 commits    ████░░░░░░░░░░░░░░░░░░░░░ 19.05 %
-  instay-be            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 9.52 %
-  instay-fe            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 9.52 %
-  instay-infra         1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 4.76 %
-  tienhai2808          1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 4.76 %
+> reality_loop-be      5 commits    ██████░░░░░░░░░░░░░░░░░░░ 26.32 %
+  instay-ai            4 commits    █████░░░░░░░░░░░░░░░░░░░░ 21.05 %
+  reality_loop-fe      4 commits    █████░░░░░░░░░░░░░░░░░░░░ 21.05 %
+  instay-be            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
+  instay-fe            2 commits    ██░░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
+  instay-infra         1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
+  tienhai2808          1 commits    █░░░░░░░░░░░░░░░░░░░░░░░░ 5.26 %
 ```
 <!--END_SECTION:dashboard-->
