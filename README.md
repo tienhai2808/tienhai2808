@@ -26,8 +26,8 @@ $ languages --top5
   Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.37 %
 
 $ projects --top10
-> reality_loop-be      4 commits    ████████████░░░░░░░░░░░░░ 50.00 %
-  reality_loop-fe      3 commits    █████████░░░░░░░░░░░░░░░░ 37.50 %
-  tienhai2808          1 commits    ███░░░░░░░░░░░░░░░░░░░░░░ 12.50 %
+> reality_loop-fe      3 commits    ██████████░░░░░░░░░░░░░░░ 42.86 %
+  reality_loop-be      3 commits    ██████████░░░░░░░░░░░░░░░ 42.86 %
+  tienhai2808          1 commits    ███░░░░░░░░░░░░░░░░░░░░░░ 14.29 %
 ```
 <!--END_SECTION:dashboard-->
