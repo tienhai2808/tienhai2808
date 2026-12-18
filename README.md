@@ -19,14 +19,14 @@ $ tools --list
 > RabbitMQ, Kafka, Docker, Jupyter Notebook, Ubuntu, AWS, Google Cloud
 
 $ languages --top5
-> C#                   21.3 MB      ██████████████████░░░░░░░ 73.25 %
-  TypeScript           3.1 MB       ██░░░░░░░░░░░░░░░░░░░░░░░ 10.78 %
-  Go                   2.8 MB       ██░░░░░░░░░░░░░░░░░░░░░░░ 9.56 %
-  JavaScript           593.9 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 2.00 %
-  Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.37 %
+> C#                   11.4 MB      ██████████████░░░░░░░░░░░ 59.07 %
+  TypeScript           3.3 MB       ████░░░░░░░░░░░░░░░░░░░░░ 16.99 %
+  Go                   2.8 MB       ███░░░░░░░░░░░░░░░░░░░░░░ 14.33 %
+  JavaScript           593.9 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 2.99 %
+  Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 2.05 %
 
 $ projects --top10
-> reality_loop-fe      2 commits    ████████████░░░░░░░░░░░░░ 50.00 %
-  reality_loop-be      2 commits    ████████████░░░░░░░░░░░░░ 50.00 %
+> reality_loop-fe      3 commits    ████████████░░░░░░░░░░░░░ 50.00 %
+  reality_loop-be      3 commits    ████████████░░░░░░░░░░░░░ 50.00 %
 ```
 <!--END_SECTION:dashboard-->
