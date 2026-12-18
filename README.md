@@ -26,7 +26,7 @@ $ languages --top5
   Java                 406.7 KB     ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.37 %
 
 $ projects --top10
-> reality_loop-be      2 commits    ████████████░░░░░░░░░░░░░ 50.00 %
-  reality_loop-fe      2 commits    ████████████░░░░░░░░░░░░░ 50.00 %
+> reality_loop-fe      2 commits    ████████████░░░░░░░░░░░░░ 50.00 %
+  reality_loop-be      2 commits    ████████████░░░░░░░░░░░░░ 50.00 %
 ```
 <!--END_SECTION:dashboard-->
